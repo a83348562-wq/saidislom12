@@ -1,0 +1,6 @@
+ISHGA TUSHIRISH: ZIP ni oching va index.html ni brauzerda oching. Internet kerak (Three.js CDN dan yuklanadi).
+
+UCHISH: I (dvigatel) -> Shift (gaz) -> tezlik yetganda W -> G (shassi yig'ish).
+QO'NISH: PFD dagi yashil nuqtani markazda tuting, gazni kamaytiring (Ctrl yoki Z), F (flaps 2), G (shassi), yo'lakka sekin qo'ning, B bilan to'xtang.
+Eslatma: Ctrl+W brauzer oynasini yopadi, shuning uchun gazni kamaytirishda Z ni ishlating.
+Manzil aeroport to'g'ri oldinda joylashgan, masofa o'yin uchun qisqartirilgan. Bu o'yin, haqiqiy trenajyor emas.

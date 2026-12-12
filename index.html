@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Flight Simulator: World Airlines</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"></head><body>
+<canvas id="gl"></canvas>
+<div id="load"><i class="cloud a"></i><i class="cloud b"></i><i class="cloud c"></i><b class="jet">✈</b><h1>FLIGHT SIMULATOR<small>WORLD AIRLINES</small></h1><p>Your sky. Your flight. Your world.</p><div class="bar"><i id="prog"></i></div><span id="pct">0%</span><button id="skip">O‘tkazib yuborish</button></div>
+<div id="ui" hidden></div>
+<div id="hud" hidden><div id="tape"></div><canvas id="pfd" width="200" height="160"></canvas><div id="msg"></div><div id="atc"></div>
+<div id="bar"><button data-k="KeyI">Dvigatel (I)</button><button data-k="KeyG">Shassi (G)</button><button data-k="KeyF">Flaps (F)</button><button data-k="KeyL">Chiroq (L)</button><button data-k="KeyC">Kamera (C)</button><button data-k="KeyP">Avtopilot (P)</button><button data-k="KeyM">Xarita (M)</button><button data-k="Escape">Pauza</button></div>
+<div id="touch"><div id="joy"><i></i></div><div id="pad"><button data-h="ShiftLeft">Gaz +</button><button data-h="KeyZ">Gaz −</button><button data-h="KeyQ">Yaw ◀</button><button data-h="KeyE">Yaw ▶</button><button data-h="KeyB">Tormoz</button><button data-h="Space">Spoyler</button></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="js/config.js"></script><script src="js/audio.js"></script><script src="js/world.js"></script><script src="js/flightPhysics.js"></script><script src="js/game.js"></script></body></html>
